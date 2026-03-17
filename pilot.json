@@ -1,0 +1,10 @@
+[
+    {
+        "name": "Go run project (current working directory)",
+        "command": "go run {{cwd_path}}"
+    },
+    {
+        "name": "Run bash script",
+        "command": "bash {{file_path}}"
+    }
+]
